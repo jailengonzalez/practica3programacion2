@@ -1,0 +1,11 @@
+C:\Programacion2\Practica3\Practica3\bin\Debug\Practica3.exe.config
+C:\Programacion2\Practica3\Practica3\bin\Debug\Practica3.exe
+C:\Programacion2\Practica3\Practica3\bin\Debug\Practica3.pdb
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.csproj.AssemblyReference.cache
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.Properties.Resources.resources
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.csproj.GenerateResource.cache
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.csproj.CoreCompileInputs.cache
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.exe
+C:\Programacion2\Practica3\Practica3\obj\Debug\Practica3.pdb
+C:\Programacion2\Practica3\Practica3\bin\Debug\PROGRAMACION.mdf
+C:\Programacion2\Practica3\Practica3\bin\Debug\PROGRAMACION_log.ldf
